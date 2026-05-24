@@ -9,5 +9,5 @@ class AudioStreamReceiver(private val player: AudioPlayer) {
         if (data.isNotEmpty()) player.playChunk(data)
     }
 
-    fun clear() = player.clearAndStop()
+    fun clear() = player.stop()
 }
